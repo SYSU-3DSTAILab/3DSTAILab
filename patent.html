@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>专利和软著 | 3DSTAILab</title>
+  <title>知识产权 | 3DSTAILab</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   <!-- 1. 引入 DaisyUI 和 Tailwind -->
@@ -170,63 +170,82 @@
             </li>
           </ul>
 
-        <div>
+        </div>
+
+        <!-- ==================== 专著 ==================== -->
+        <div id="monographs" class="scroll-mt-32">
           <h2 class="text-2xl font-bold text-primary flex items-center border-b border-dashed border-gray-200 pb-4 mb-6">
             <div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center mr-3 text-primary">
-              <i class="fas fa-book"></i>
+              <i class="fas fa-book" aria-hidden="true"></i>
             </div>
-            参编专著 <span class="text-base font-normal text-gray-400 ml-2">Monographs</span>
+            专著 <span class="text-base font-normal text-gray-400 ml-2">Monographs</span>
           </h2>
-          <ul class="project-list text-gray-700 text-lg pl-2">
 
-            <li>
-              <span class="font-bold text-slate-800">中国智慧城市应用案例集（2026）</span> 
-              <span class="text-sm text-gray-500 ml-2">（ISBN：9787521018547，出版年月：2026-07）</span>
-            </li>
-            <li>
-              <span class="font-bold text-slate-800">隧道工程测量</span> 
-            </li>
+          <div id="monographs-editor" class="mb-8">
+            <h3 class="text-xl font-bold text-primary border-l-4 border-primary pl-3 mb-4">主编</h3>
+            <ul class="project-list text-gray-700 text-lg pl-2">
+              <li>
+                <span id="pointgrammetry-title" class="font-bold text-slate-800">Pointgrammetry Principles and Applications: LiDAR 3D Point Cloud Intelligent Processing</span>
+                <span class="text-sm text-gray-500 ml-2">（ISBN：9780443516979，出版年月：2026-11）</span>
+              </li>
+            </ul>
+          </div>
 
-          </ul>
-
+          <div id="monographs-contributor">
+            <h3 class="text-xl font-bold text-primary border-l-4 border-primary pl-3 mb-4">参编</h3>
+            <ul class="project-list text-gray-700 text-lg pl-2">
+              <li>
+                <span class="font-bold text-slate-800">中国智慧城市应用案例集（2026）</span>
+                <span class="text-sm text-gray-500 ml-2">（ISBN：9787521018547，出版年月：2026-07）</span>
+              </li>
+              <li>
+                <span class="font-bold text-slate-800">隧道工程测量</span>
+              </li>
+            </ul>
+          </div>
         </div>
-        
 
-
-        </div>
-        <!-- ==================== 参与标准 ==================== -->
-        <div>
+        <!-- ==================== 标准 ==================== -->
+        <div id="standards">
           <h2 class="text-2xl font-bold text-primary flex items-center border-b border-dashed border-gray-200 pb-4 mb-6">
             <div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center mr-3 text-primary">
-              <i class="fas fa-file-alt"></i>
+              <i class="fas fa-file-alt" aria-hidden="true"></i>
             </div>
-            主持/参与标准 <span class="text-base font-normal text-gray-400 ml-2">Standards Development</span>
+            标准 <span class="text-base font-normal text-gray-400 ml-2">Standards</span>
           </h2>
-          
-          <ul class="project-list text-gray-700 text-lg pl-2">
-            <li>
-              <span class="font-bold text-slate-800">IEEE 3D LiDAR Segmentation MetaData Working Group</span> 
-              <span class="text-sm text-gray-500 ml-2">（主持，国际标准，时间: 2026年9月）</span>
-            </li>
-            <li>
-              <span class="font-bold text-slate-800">IEEE P1936.20, 无人驾驶飞行器光探测与测距(LiDAR)遥感操作规范</span> 
-              <span class="text-sm text-gray-500 ml-2">（参与，国际标准，时间: 2025年11月）</span>
-            </li>
-            <li>
-              <span class="font-bold text-slate-800">IEEE P1937.6, 基于机载激光雷达(LiDAR)的架空线路电力故障识别标准</span> 
-              <span class="text-sm text-gray-500 ml-2">（参与，国际标准，时间: 2025年11月）</span>
-            </li>
-            <li>
-              <span class="font-bold text-slate-800">数字孪生模型评估规范</span> 
-              <span class="text-sm text-gray-500 ml-2">（参与，团体标准，发布单位: 广电计量检测集团股份有限公司，时间: 2023年11月）</span>
-            </li>
-            <li>
-              <span class="font-bold text-slate-800">自动驾驶高精地图数据交互接口</span> 
-              <span class="text-sm text-gray-500 ml-2">（参与，团体标准，起草单位: 同济大学，时间: 2024年06月）</span>
-            </li>
-          </ul>
+          <div class="space-y-8">
+            <div id="standards-led">
+              <h3 class="text-xl font-bold text-primary border-l-4 border-primary pl-3 mb-4">主持</h3>
+              <ul class="project-list text-gray-700 text-lg pl-2">
+                <li>
+                  <span class="font-bold text-slate-800">IEEE 3D LiDAR Segmentation MetaData Working Group</span>
+                  <span class="text-sm text-gray-500 ml-2">（国际标准，时间: 2026年9月）</span>
+                </li>
+              </ul>
+            </div>
+            <div id="standards-participated">
+              <h3 class="text-xl font-bold text-primary border-l-4 border-primary pl-3 mb-4">参与</h3>
+              <ul class="project-list text-gray-700 text-lg pl-2">
+                <li>
+                  <span class="font-bold text-slate-800">IEEE P1936.20, 无人驾驶飞行器光探测与测距(LiDAR)遥感操作规范</span>
+                  <span class="text-sm text-gray-500 ml-2">（国际标准，时间: 2025年11月）</span>
+                </li>
+                <li>
+                  <span class="font-bold text-slate-800">IEEE P1937.6, 基于机载激光雷达(LiDAR)的架空线路电力故障识别标准</span>
+                  <span class="text-sm text-gray-500 ml-2">（国际标准，时间: 2025年11月）</span>
+                </li>
+                <li>
+                  <span class="font-bold text-slate-800">数字孪生模型评估规范</span>
+                  <span class="text-sm text-gray-500 ml-2">（团体标准，发布单位: 广电计量检测集团股份有限公司，时间: 2023年11月）</span>
+                </li>
+                <li>
+                  <span class="font-bold text-slate-800">自动驾驶高精地图数据交互接口</span>
+                  <span class="text-sm text-gray-500 ml-2">（团体标准，起草单位: 同济大学，时间: 2024年06月）</span>
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
-
 
       </div>
     </section>
